@@ -37,7 +37,7 @@
         <a href="{{ post.arxivurl | escape }}" target="_blank" rel="noopener noreferrer"><i class="ai ai-fw ai-arxiv" aria-hidden="true"></i> arXiv</a>
       {% endif %}
       {% if post.paperurl %}
-        <a href="{{ post.paperurl | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> Paper</a>
+        <a href="{{ post.paperurl | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> {{ post.paper_label | default: "Paper" | escape }}</a>
       {% endif %}
       {% if post.bibtexurl %}
         <a href="{{ base_path }}{{ post.bibtexurl | escape }}" download><i class="fas fa-fw fa-download" aria-hidden="true"></i> BibTeX</a>

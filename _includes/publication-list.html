@@ -1,6 +1,6 @@
 {% include base_path %}
 
-{% assign publications_by_year = site.publications | group_by_exp: "post", "post.date | date: '%Y'" | sort: "name" | reverse %}
+{% assign publications_by_year = site.publications | group_by_exp: "post", "post.publication_date | default: post.date | date: '%Y'" | sort: "name" | reverse %}
 
 <h1 class="publication-list__heading">Publications</h1>
 
