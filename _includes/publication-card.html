@@ -1,6 +1,7 @@
 {% include base_path %}
 
 {% assign publication_type_label = post.publication_type | replace: "_", " " | capitalize %}
+{% assign bibtex_id = post.url | default: post.permalink | slugify | prepend: "bibtex-" %}
 
 <article class="publication-card">
   <h2 class="publication-card__title">
@@ -40,7 +41,7 @@
         <a href="{{ post.paperurl | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> {{ post.paper_label | default: "Paper" | escape }}</a>
       {% endif %}
       {% if post.bibtexurl %}
-        <a href="{{ base_path }}{{ post.bibtexurl | escape }}" download><i class="fas fa-fw fa-download" aria-hidden="true"></i> BibTeX</a>
+        <a class="publication-card__bibtex-toggle" id="{{ bibtex_id }}-toggle" href="{{ base_path }}{{ post.bibtexurl | escape }}" data-bibtex-panel="{{ bibtex_id }}" aria-label="BibTeX for {{ post.title | escape }}" download><i class="fas fa-fw fa-code" aria-hidden="true"></i> BibTeX <i class="fas fa-chevron-down publication-bibtex__chevron" aria-hidden="true"></i></a>
       {% endif %}
       {% if post.link %}
         <a href="{{ post.link | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Project</a>
@@ -53,4 +54,17 @@
       {% endif %}
     </span>
   </div>
+
+  {% if post.bibtexurl %}
+    <div class="publication-bibtex" id="{{ bibtex_id }}" role="region" aria-labelledby="{{ bibtex_id }}-toggle" hidden>
+      <pre class="publication-bibtex__entry" tabindex="0"><code></code></pre>
+      <div class="publication-bibtex__footer">
+        <span class="publication-bibtex__status" role="status" aria-live="polite"></span>
+        <div class="publication-bibtex__actions">
+          <button class="publication-bibtex__action publication-bibtex__copy" type="button" title="Copy BibTeX" aria-label="Copy BibTeX" disabled><i class="fas fa-fw fa-clone" aria-hidden="true"></i></button>
+          <a class="publication-bibtex__action" href="{{ base_path }}{{ post.bibtexurl | escape }}" title="Download BibTeX" aria-label="Download BibTeX" download><i class="fas fa-fw fa-download" aria-hidden="true"></i></a>
+        </div>
+      </div>
+    </div>
+  {% endif %}
 </article>

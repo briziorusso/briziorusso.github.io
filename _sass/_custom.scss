@@ -190,20 +190,129 @@ a.publication-card__venue {
   gap: 0.3rem;
   margin-left: auto;
 
-  a {
+  a,
+  button {
     display: inline-flex;
     align-items: center;
+    margin: 0;
     padding: 0.15rem 0.35rem;
+    border: 0;
     border-radius: 2px;
+    background: transparent;
     color: mix(#fff, $text-color, 15%);
+    font-family: inherit;
     font-size: $type-size-7;
+    line-height: inherit;
     text-decoration: none;
+    cursor: pointer;
 
     &:hover {
       color: $link-color-hover;
       background: rgba($link-color, 0.07);
       text-decoration: none;
     }
+
+    &:focus-visible {
+      outline: 2px solid $link-color;
+      outline-offset: 2px;
+    }
+  }
+}
+
+.publication-bibtex__chevron {
+  margin-left: 0.35em;
+  font-size: 0.8em;
+}
+
+.publication-card__bibtex-toggle[aria-expanded="true"] {
+  color: $link-color;
+  background: rgba($link-color, 0.07);
+
+  .publication-bibtex__chevron {
+    transform: rotate(180deg);
+  }
+}
+
+.publication-bibtex {
+  margin-top: 0.65rem;
+  padding: 0.8rem;
+  border: 1px solid mix($text-color, $background-color, 15%);
+  border-radius: $border-radius;
+  background: mix(#fff, $lighter-gray, 50%);
+
+  &[hidden] {
+    display: none;
+  }
+}
+
+.publication-bibtex__entry {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  font-family: $monospace;
+  font-size: 0.75rem;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+
+  code {
+    padding: 0;
+    background: transparent;
+    font: inherit;
+  }
+}
+
+.publication-bibtex__footer {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.6rem;
+  margin-top: 0.6rem;
+}
+
+.publication-bibtex__status {
+  flex: 1;
+  min-width: 0;
+  font-size: $type-size-7;
+}
+
+.publication-bibtex__actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 0.35rem;
+}
+
+.publication-bibtex__action {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  margin: 0;
+  padding: 0;
+  border: 1px solid mix($text-color, $background-color, 15%);
+  border-radius: $border-radius;
+  background: $background-color;
+  color: $text-color;
+  font-size: 0.85rem;
+  text-decoration: none;
+  cursor: pointer;
+
+  &:hover {
+    color: $link-color-hover;
+    background: rgba($link-color, 0.07);
+    text-decoration: none;
+  }
+
+  &:focus-visible {
+    outline: 2px solid $link-color;
+    outline-offset: 2px;
+  }
+
+  &:disabled {
+    opacity: 0.45;
+    cursor: default;
   }
 }
 
