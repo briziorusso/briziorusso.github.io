@@ -1,0 +1,195 @@
+# Newest first. Keep preprint releases and conference presentations separate.
+# Dates come from arXiv histories, event programmes, slides and the CV.
+# Presentation speakers confirmed by Fabrizio: himself, except Gradual Semantics
+# at KR 2025, which Anna Rapberger presented.
+# Luiss (March 2025), Lloyds (August 2025) and Solidatus Prize (June 2026)
+# dates confirmed by Fabrizio.
+# Presentation formats confirmed by Fabrizio: AAAI 2026 and KR 2025 oral;
+# UAI, CDM and CLeaR posters.
+
+- id: cabinet-office-2026
+  date: "Dec 2026"
+  text: >-
+    📚 Delighted to have delivered **AI Fundamentals for the Cabinet Office**, a full-day course through the Imperial Policy Forum!
+    [Teaching](/teaching/#teaching).
+
+- id: whitehall-2026
+  date: "Nov 2026"
+  text: >-
+    🎉 That's a wrap on teaching eight weeks of **AI Fundamentals for Whitehall**!
+    I delivered the course through the Imperial Policy Forum from 2 October to 27 November.
+
+- id: carla-demo-preprint
+  date: "Nov 2026"
+  text: >-
+    🎉 **CArLA is heading to AAAI 2027!** Our demonstration paper,
+    [CArLA: a tool for transparent and contestable causal discovery](https://clarg-group.github.io/CArLA/media/research/Russo_v2.pdf),
+    is now available as a preprint. [Watch the demo](https://clarg-group.github.io/CArLA/demo/).
+
+- id: optimal-correction-sets-preprint
+  date: "Oct 2026"
+  text: >-
+    **New preprint!** Excited to share [Optimal Correction Sets for Provable Redress of Contestable Causal Discovery](https://arxiv.org/abs/2610.33138),
+    extending our work on repairing and challenging inconsistent causal evidence.
+
+- id: hagen-talk-2026
+  date: "Sep 2026"
+  text: >-
+    Great to share our work on **Optimal Correction Sets for Argumentative Causal Discovery** in an invited talk at the
+    [AIG Oberseminar, FernUniversität in Hagen](https://www.fernuni-hagen.de/mi/fakultaet/aktuelles/vortrag_russo.shtml).
+
+- id: causally-fellowship
+  date: "Sep 2026"
+  text: >-
+    🚀 Excited to start the two-year **Imperial Policy Forum Research Fellowship (AI)** I was awarded to lead
+    [CausAlly: Collaborative Causal Discovery for AI-Aided Decision-Making](/research/#current-focus-causally)!
+
+- id: cdm-presentations-2026
+  date: "Aug 2026"
+  text: >-
+    **Two posters at the Causality in Decision Making workshop at UAI 2026!**
+    I presented [A Unifying Perspective on Causal World Models](https://openreview.net/forum?id=86rX0AkRFc)
+    and [Operationalising Relative Causal Knowledge](https://openreview.net/forum?id=LaHdJWzWcG).
+
+- id: llm-causal-discovery-uai
+  date: "Aug 2026"
+  text: >-
+    I presented [Leveraging Large Language Models for Causal Discovery](https://proceedings.mlr.press/v337/li26e.html)
+    as a **poster at UAI 2026**! Congratulations to Zihao Li, whose MSc project grew into this paper.
+
+- id: causal-world-models-preprint
+  date: "Aug 2026"
+  text: >-
+    📄 **New preprint!** [A Unifying Perspective on Causal World Models: From Observations to Representations to Structure](https://arxiv.org/abs/2608.13456),
+    with Avinash Kori.
+
+- id: relative-causal-knowledge-preprint
+  date: "Aug 2026"
+  text: >-
+    **New preprint!** [Operationalising Relative Causal Knowledge: Backbone Identifiability from Private Reports on a Shared Outcome](https://arxiv.org/abs/2608.10664),
+    with Mark Somers.
+
+- id: lloyds-talk-2026
+  date: "Aug 2026"
+  text: >-
+    Great to be back at the **Lloyds Banking Group Summer School** to give
+    *Causal AI You Can Challenge: From Data to Decisions in Banking*!
+
+- id: linda-presentation-2026
+  date: "Jul 2026"
+  text: >-
+    I presented [Optimal Correction Sets for Argumentative Causal Discovery](https://linda-workshop26.cs.uni-paderborn.de/)
+    at **LINDA, KR/FLoC 2026**, in Lisbon!
+
+- id: joefest-presentation-2026
+  date: "Jul 2026"
+  text: >-
+    I presented [Operationalising Relative Causal Knowledge: Backbone Identifiability from Private Reports](https://joefest26.github.io/pdfs/joefest-paper1.pdf)
+    at **JoeFest, KR/FLoC 2026**, in Lisbon!
+
+- id: solidatus-project-prize
+  date: "Jun 2026"
+  text: >-
+    🏆 Huge congratulations to my MEng supervisee **Dhruv Himatsingka**, who won the **Solidatus Project Prize** for
+    *Bridging Gradual Semantics and Graph Neural Networks for Argumentative Causal Discovery*!
+
+- id: imperial-guest-lecture-2026
+  date: "Feb 2026"
+  text: >-
+    I enjoyed giving a guest lecture on **Causal Discovery for Trustworthy AI** in Imperial's
+    *Ethics, Fairness and Explanation in AI* module. [Slides](/files/pdf/teaching/efi-lecture-comp70076-2026-02-19.pdf).
+
+- id: llm-causal-discovery-preprint
+  date: "Feb 2026"
+  text: >-
+    **New preprint!** [Leveraging Large Language Models for Causal Discovery: a Constraint-based, Argumentation-driven Approach](https://arxiv.org/abs/2602.16481),
+    with Zihao Li.
+
+- id: gnn-aaai-presentation
+  date: "Jan 2026"
+  text: >-
+    🎤 **Oral presentation at AAAI 2026!** I presented
+    [Heterogeneous Graph Neural Networks for Assumption-Based Argumentation](https://ojs.aaai.org/index.php/AAAI/article/view/38985).
+    The work grew out of Preesha Gehlot's MEng project. Congratulations, Preesha!
+    [Recording](https://underline.io/lecture/142653-heterogeneous-graph-neural-networks-for-assumption-based-argumentation).
+
+- id: queensland-talk-2025
+  date: "Nov 2025"
+  text: >-
+    🎤 Delighted to present **CausAlly: Collaborative Causal Discovery for AI-Aided Decision-Making** at the
+    **Minds and Machines Workshop, University of Queensland**, in Brisbane!
+    [Slides](/files/talks/minds-and-machines-workshop-causally-xai-2025.pptx).
+
+- id: xaifin-cochair-2025
+  date: "Nov 2025"
+  text: >-
+    I enjoyed co-chairing [XAI-FIN 2025](https://sites.google.com/view/2025-workshop-explainable-ai/),
+    the workshop on explainable AI in finance at **ICAIF**.
+
+- id: gradual-semantics-kr
+  date: "Nov 2025"
+  text: >-
+    👏 **Oral presentation at KR 2025!** Anna Rapberger presented our paper
+    [On Gradual Semantics for Assumption-Based Argumentation](https://proceedings.kr.org/2025/50/)
+    in Melbourne. Thanks, Anna!
+
+- id: gnn-aba-preprint
+  date: "Nov 2025"
+  text: >-
+    **New preprint!** [Heterogeneous Graph Neural Networks for Assumption-Based Argumentation](https://arxiv.org/abs/2511.08982),
+    with Preesha Gehlot, Anna Rapberger and Francesca Toni.
+
+- id: gnn-argapp-presentation
+  date: "Nov 2025"
+  text: >-
+    I presented [Heterogeneous Graph Neural Networks for Credulous Acceptance of Assumptions in ABA](https://hal.science/hal-05339535v1/file/ArgApp2025_Proceedings.pdf#page=16)
+    at **Arg&App, KR 2025**, in Melbourne!
+
+- id: lloyds-talk-2025
+  date: "Aug 2025"
+  text: >-
+    I enjoyed speaking on **Causal Discovery for Trustworthy AI** at the **Lloyds Banking Group Summer School**.
+    [Slides](/files/talks/lloyds-cd4tai-banking-2026.pptx).
+
+- id: gradual-semantics-preprint
+  date: "Jul 2025"
+  text: >-
+    **New preprint!** [On Gradual Semantics for Assumption-Based Argumentation](https://arxiv.org/abs/2507.10076),
+    with Anna Rapberger, Antonio Rago and Francesca Toni.
+
+- id: lendable-talk-2025
+  date: "Jul 2025"
+  text: >-
+    Great to give an invited talk on **Causal Discovery for Trustworthy AI** at the
+    **Lendable Journal Club**. [Slides](/files/talks/lendable-journal-club-2025.pdf).
+
+- id: shapley-clear-presentation
+  date: "May 2025"
+  text: >-
+    I presented [Shapley-PC: Constraint-based Causal Structure Learning with a Shapley Inspired Framework](https://proceedings.mlr.press/v275/russo25a.html)
+    as a **poster at CLeaR 2025**! Excited to share this work with the causal learning community.
+
+- id: kcl-icl-workshop-2025
+  date: "Mar 2025"
+  text: >-
+    Delighted to have co-organised the **KCL–Imperial Workshop on Causality**!
+    [Programme](/files/talks/kcl-icl-causality-workshop-2025.pptx).
+
+- id: luiss-guest-lecture-2025
+  date: "Mar 2025"
+  text: >-
+    Great to share **Causal Discovery for Trustworthy AI** with BSc students in a guest lecture for
+    **Data Science In Action at Luiss Guido Carli**, Rome. [Slides](/files/talks/luiss-intro-cd4tai-2025.pptx).
+
+- id: carla-research-associate
+  date: "Mar 2025"
+  text: >-
+    🎓 **PhD completed at Imperial!** I became a **Research Associate, co-investigator and technical lead** on
+    [CArLA](https://clarg-group.github.io/CArLA/), the ERC Proof of Concept project developing interactive, contestable causal discovery.
+
+- id: shapley-preprint-update
+  date: "Feb 2025"
+  text: >-
+    **Updated preprint!** The [CLeaR version of Shapley-PC](https://arxiv.org/abs/2312.11582v3)
+    is now available, with the full theoretical and experimental results.
+

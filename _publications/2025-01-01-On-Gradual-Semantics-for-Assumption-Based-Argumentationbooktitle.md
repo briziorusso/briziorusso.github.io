@@ -14,5 +14,6 @@ venue: 'In Proceedings of the 22nd International Conference on Principles of Kno
 paperurl: 'https://proceedings.kr.org/2025/50/'
 arxivurl: 'https://arxiv.org/abs/2507.10076'
 bibtexurl: '/files/bibtex/rapberger2025gradual.bib'
+code: 'https://github.com/briziorusso/GradualABA'
 citation: ' Anna Rapberger,  Fabrizio Russo,  Antonio Rago,  Francesca Toni, &quot;On Gradual Semantics for Assumption-Based Argumentation.&quot; In Proceedings of the 22nd International Conference on Principles of Knowledge Representation and Reasoning, KR 2025, 2025.'
 ---

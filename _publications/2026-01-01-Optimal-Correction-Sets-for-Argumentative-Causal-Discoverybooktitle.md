@@ -13,5 +13,6 @@ date: 2026-01-05
 venue: 'LINDA 2026: Logical Approaches to Handling Inconsistent Data, co-located with KR / FLoC 2026'
 paperurl: 'https://linda-workshop26.cs.uni-paderborn.de/wp-content/uploads/2026/06/linda-final5.pdf'
 bibtexurl: '/files/bibtex/russo2026optimal.bib'
+code: 'https://github.com/briziorusso/ArgCausalDisco/tree/MCS'
 citation: ' Fabrizio Russo,  Giuseppe Mazzotta,  Carmine Dodaro,  Francesco Ricca,  Francesca Toni, &quot;Optimal Correction Sets for Argumentative Causal Discovery.&quot; LINDA 2026: Logical Approaches to Handling Inconsistent Data, co-located with KR / FLoC 2026.'
 ---

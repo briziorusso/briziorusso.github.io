@@ -39,6 +39,176 @@
   opacity: 0.25;
 }
 
+/* Compact, dated news on the home page. */
+.home-news {
+  margin-top: 2rem;
+
+  .news-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .news-item {
+    display: grid;
+    grid-template-columns: 6rem minmax(0, 1fr);
+    gap: 1rem;
+    margin: 0;
+    padding: 0.65rem 0;
+    list-style: none;
+  }
+
+  .news-item__date {
+    padding-top: 0.1rem;
+    color: mix(#fff, $text-color, 15%);
+    font-size: 0.8rem;
+    font-weight: 600;
+    white-space: nowrap;
+  }
+
+  .news-item__content p {
+    margin: 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
+  }
+
+  .news-archive {
+    margin-top: 0.7rem;
+  }
+
+  .news-archive summary {
+    width: fit-content;
+    margin-bottom: 0.6rem;
+    color: $link-color;
+    font-size: 0.85rem;
+    cursor: pointer;
+
+    &:hover {
+      color: $link-color-hover;
+    }
+
+    &:focus-visible {
+      outline: 2px solid $link-color;
+      outline-offset: 3px;
+    }
+  }
+}
+
+@media (max-width: 600px) {
+  .home-news .news-item {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.15rem;
+    padding: 0.7rem 0;
+  }
+}
+
+/* Compact research descriptions with native disclosure controls. */
+.research-sections {
+  margin: 1.25rem 0 1.6rem;
+}
+
+.research-section {
+  border-top: 1px solid $border-color;
+  scroll-margin-top: 1rem;
+
+  &:last-child {
+    border-bottom: 1px solid $border-color;
+  }
+
+  &__summary {
+    display: block;
+    padding: 0.65rem 0;
+    list-style: none;
+    cursor: pointer;
+
+    &::-webkit-details-marker {
+      display: none;
+    }
+
+    &::marker {
+      content: "";
+    }
+
+    &:focus-visible {
+      outline: 2px solid $link-color;
+      outline-offset: 3px;
+    }
+  }
+
+  .research-section__title {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font-size: 1rem;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  &__control {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    gap: 0.45em;
+    min-height: 1.8rem;
+    padding: 0.2rem 0.55rem;
+    border: 1px solid $border-color;
+    border-radius: $border-radius;
+    color: $link-color;
+    font-size: 0.7rem;
+    font-weight: 400;
+    line-height: 1.3;
+  }
+
+  &__summary:hover .research-section__control {
+    border-color: $link-color;
+    background: rgba($link-color, 0.07);
+  }
+
+  &__chevron {
+    font-size: 0.8em;
+  }
+
+  &__collapse {
+    display: none;
+  }
+
+  &[open] {
+    .research-section__expand {
+      display: none;
+    }
+
+    .research-section__collapse {
+      display: inline;
+    }
+
+    .research-section__chevron {
+      transform: rotate(180deg);
+    }
+  }
+
+  &__body {
+    padding: 0.1rem 0 0.85rem;
+    font-size: 0.95rem;
+    line-height: 1.6;
+
+    p {
+      margin-bottom: 0.8rem;
+    }
+
+    li {
+      margin-bottom: 0.35rem;
+    }
+
+    > :last-child {
+      margin-bottom: 0;
+    }
+  }
+}
+
 /* Publication list cards, adapted from the ADIX publications layout. */
 .publication-list__heading {
   margin-bottom: 0.35rem;
@@ -216,6 +386,23 @@ a.publication-card__venue {
       outline: 2px solid $link-color;
       outline-offset: 2px;
     }
+  }
+}
+
+.publication-bibtex__tex {
+  display: inline-block;
+  margin-right: 0.3em;
+  font-family: "Times New Roman", Times, serif;
+  font-size: 1.15em;
+  font-weight: 400;
+  line-height: 1;
+  white-space: nowrap;
+
+  span {
+    position: relative;
+    top: 0.22em;
+    margin-left: -0.16em;
+    margin-right: -0.08em;
   }
 }
 

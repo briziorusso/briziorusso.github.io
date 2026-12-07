@@ -14,5 +14,6 @@ venue: 'Proceedings of the 42nd Conference on Uncertainty in Artificial Intellig
 paperurl: 'https://proceedings.mlr.press/v337/li26e.html'
 arxivurl: 'https://arxiv.org/abs/2602.16481'
 bibtexurl: '/files/bibtex/li2026leveraging.bib'
+code: 'https://github.com/briziorusso/ArgCausalDisco/tree/ABAPC-LLM'
 citation: ' Zihao Li, Fabrizio Russo, &quot;Leveraging Large Language Models for Causal Discovery: a Constraint-based, Argumentation-driven Approach.&quot; Proceedings of the 42nd Conference on Uncertainty in Artificial Intelligence, PMLR 337:3631-3667, 2026.'
 ---

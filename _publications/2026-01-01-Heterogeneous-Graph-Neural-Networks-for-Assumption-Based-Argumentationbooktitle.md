@@ -14,5 +14,6 @@ venue: 'In Proceedings of the 40th Annual AAAI Conference on Artificial Intellig
 paperurl: 'https://ojs.aaai.org/index.php/AAAI/article/view/38985'
 arxivurl: 'https://arxiv.org/abs/2511.08982'
 bibtexurl: '/files/bibtex/gehlot2026heterogeneous.bib'
+code: 'https://github.com/briziorusso/GNN4ABA'
 citation: ' Preesha Gehlot,  Anna Rapberger,  Fabrizio Russo,  Francesca Toni, &quot;Heterogeneous Graph Neural Networks for Assumption-Based Argumentation.&quot; In Proceedings of the 40th Annual AAAI Conference on Artificial Intelligence, AAAI-26, 2026.'
 ---

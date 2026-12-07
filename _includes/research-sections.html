@@ -1,0 +1,21 @@
+{% include base_path %}
+
+<div class="research-sections">
+  {% for research_section in site.data.research %}
+    <details class="research-section" id="{{ research_section.id | escape }}">
+      <summary class="research-section__summary">
+        <h2 class="research-section__title">
+          <span>{{ research_section.title | escape }}</span>
+          <span class="research-section__control" aria-hidden="true">
+            <span class="research-section__expand">Expand</span>
+            <span class="research-section__collapse">Collapse</span>
+            <i class="fas fa-chevron-down research-section__chevron"></i>
+          </span>
+        </h2>
+      </summary>
+      <div class="research-section__body">{{ research_section.description | markdownify }}</div>
+    </details>
+  {% endfor %}
+</div>
+
+<script src="{{ base_path }}/assets/js/research-sections.js" defer></script>

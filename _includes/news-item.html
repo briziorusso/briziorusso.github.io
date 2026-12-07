@@ -1,0 +1,4 @@
+<li class="news-item" id="news-{{ news_item.id | escape }}">
+  <span class="news-item__date">{{ news_item.date | escape }}</span>
+  <div class="news-item__content">{{ news_item.text | markdownify }}</div>
+</li>

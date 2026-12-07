@@ -1,0 +1,20 @@
+{% if site.data.news.size > 0 %}
+<section class="home-news" aria-labelledby="recent-news">
+  <h2 id="recent-news">Recent news</h2>
+  <ol class="news-list">
+    {% for news_item in site.data.news limit:8 %}
+      {% include news-item.html %}
+    {% endfor %}
+  </ol>
+  {% if site.data.news.size > 8 %}
+    <details class="news-archive">
+      <summary>Earlier news ({{ site.data.news.size | minus: 8 }} updates)</summary>
+      <ol class="news-list">
+        {% for news_item in site.data.news offset:8 %}
+          {% include news-item.html %}
+        {% endfor %}
+      </ol>
+    </details>
+  {% endif %}
+</section>
+{% endif %}

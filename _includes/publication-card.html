@@ -41,7 +41,7 @@
         <a href="{{ post.paperurl | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-file-alt" aria-hidden="true"></i> {{ post.paper_label | default: "Paper" | escape }}</a>
       {% endif %}
       {% if post.bibtexurl %}
-        <a class="publication-card__bibtex-toggle" id="{{ bibtex_id }}-toggle" href="{{ base_path }}{{ post.bibtexurl | escape }}" data-bibtex-panel="{{ bibtex_id }}" aria-label="BibTeX for {{ post.title | escape }}" download><i class="fas fa-fw fa-code" aria-hidden="true"></i> BibTeX <i class="fas fa-chevron-down publication-bibtex__chevron" aria-hidden="true"></i></a>
+        <a class="publication-card__bibtex-toggle" id="{{ bibtex_id }}-toggle" href="{{ base_path }}{{ post.bibtexurl | escape }}" data-bibtex-panel="{{ bibtex_id }}" aria-label="BibTeX for {{ post.title | escape }}" download><span class="publication-bibtex__tex" aria-hidden="true">T<span>E</span>X</span><i class="fas fa-chevron-down publication-bibtex__chevron" aria-hidden="true"></i></a>
       {% endif %}
       {% if post.link %}
         <a href="{{ post.link | escape }}" target="_blank" rel="noopener noreferrer"><i class="fas fa-fw fa-external-link-alt" aria-hidden="true"></i> Project</a>
