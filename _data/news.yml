@@ -11,13 +11,14 @@
   date: "Dec 2026"
   text: >-
     📚 Delighted to have delivered **AI Fundamentals for the Cabinet Office**, a full-day course through the Imperial Policy Forum!
-    [Teaching](/teaching/#teaching).
+    [Teaching](/teaching/#teaching). Thanks to my collaborators and all the attendees!
 
 - id: whitehall-2026
   date: "Nov 2026"
   text: >-
     🎉 That's a wrap on teaching eight weeks of **AI Fundamentals for Whitehall**!
-    I delivered the course through the Imperial Policy Forum from 2 October to 27 November.
+    We delivered the course through the Imperial Policy Forum throughout October and November.
+    Great engagement, tanks to my collaborators and everyone for the participation!
 
 - id: carla-demo-preprint
   date: "Nov 2026"
@@ -36,7 +37,7 @@
   date: "Sep 2026"
   text: >-
     Great to share our work on **Optimal Correction Sets for Argumentative Causal Discovery** in an invited talk at the
-    [AIG Oberseminar, FernUniversität in Hagen](https://www.fernuni-hagen.de/mi/fakultaet/aktuelles/vortrag_russo.shtml).
+    [AIG Oberseminar, FernUniversität in Hagen](https://www.fernuni-hagen.de/mi/fakultaet/aktuelles/vortrag_russo.shtml). Thanks Matthias Thimm for the invite!
 
 - id: causally-fellowship
   date: "Sep 2026"
@@ -117,14 +118,14 @@
   date: "Nov 2025"
   text: >-
     🎤 Delighted to present **CausAlly: Collaborative Causal Discovery for AI-Aided Decision-Making** at the
-    **Minds and Machines Workshop, University of Queensland**, in Brisbane!
+    **Minds and Machines Workshop, University of Queensland**, in Brisbane! Thanks Tim Miller for organising such a great event.
     [Slides](/files/talks/minds-and-machines-workshop-causally-xai-2025.pptx).
 
 - id: xaifin-cochair-2025
   date: "Nov 2025"
   text: >-
     I enjoyed co-chairing [XAI-FIN 2025](https://sites.google.com/view/2025-workshop-explainable-ai/),
-    the workshop on explainable AI in finance at **ICAIF**.
+    the workshop on explainable AI in finance at **ICAIF**. Great partecipation and a lot of food for thought.
 
 - id: gradual-semantics-kr
   date: "Nov 2025"
@@ -148,7 +149,7 @@
 - id: lloyds-talk-2025
   date: "Aug 2025"
   text: >-
-    I enjoyed speaking on **Causal Discovery for Trustworthy AI** at the **Lloyds Banking Group Summer School**.
+    I enjoyed presenting my PhD thesis work on **Causal Discovery for Trustworthy AI** at the **Lloyds Banking Group Summer School**.
     [Slides](/files/talks/lloyds-cd4tai-banking-2026.pptx).
 
 - id: gradual-semantics-preprint
@@ -160,7 +161,7 @@
 - id: lendable-talk-2025
   date: "Jul 2025"
   text: >-
-    Great to give an invited talk on **Causal Discovery for Trustworthy AI** at the
+    Great to give an invited talk on my PhD thesis **Causal Discovery for Trustworthy AI** at the
     **Lendable Journal Club**. [Slides](/files/talks/lendable-journal-club-2025.pdf).
 
 - id: shapley-clear-presentation
@@ -187,9 +188,4 @@
     🎓 **PhD completed at Imperial!** I became a **Research Associate, co-investigator and technical lead** on
     [CArLA](https://clarg-group.github.io/CArLA/), the ERC Proof of Concept project developing interactive, contestable causal discovery.
 
-- id: shapley-preprint-update
-  date: "Feb 2025"
-  text: >-
-    **Updated preprint!** The [CLeaR version of Shapley-PC](https://arxiv.org/abs/2312.11582v3)
-    is now available, with the full theoretical and experimental results.
 
